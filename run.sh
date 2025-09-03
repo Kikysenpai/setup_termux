@@ -40,8 +40,6 @@ pkg upgrade -y
 pkg install python -y
 pkg install git -y
 pkg install figlet -y
-pkg install ruby -y
-gem install lolcat -y
 pkg install neofetch
 pkg install mc
     cp bash.bashrc /data/data/com.termux/files/usr/etc
